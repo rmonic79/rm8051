@@ -1,0 +1,22 @@
+# ============================================================
+# NEVER commit: third-party material and build artifacts.
+# ============================================================
+
+# --- THIRD-PARTY material: used locally, NOT part of the release ---
+#     (the Intel and OKI documents listed in docs/00-sources.md; reference/roms, the MAME sets read by sim/run.sh fw)
+reference/*
+
+# --- Verilator / C++ / Python ---
+sim/build*/
+**/*.gch
+**/*.exe
+**/*.o
+*.vcd
+__pycache__/
+
+# --- Quartus ---
+db/
+incremental_db/
+output_files/
+*.qws
+c5_pin_model_dump.txt
